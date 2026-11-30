@@ -45,7 +45,7 @@ EOT
 #####################################################################
 FROM golang:1.27.4-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS supercronic
 # renovate: datasource=go depName=github.com/aptible/supercronic
-ARG SUPERCRONIC_VERSION=v0.2.51
+ARG SUPERCRONIC_VERSION=v0.2.52
 RUN CGO_ENABLED=0 go install github.com/aptible/supercronic@${SUPERCRONIC_VERSION}
 
 #####################################################################
