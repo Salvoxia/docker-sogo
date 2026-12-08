@@ -43,7 +43,7 @@ EOT
 #####################################################################
 # supercronic: cron replacement which runs without root privileges
 #####################################################################
-FROM golang:1.27.4-trixie@sha256:430985542100b871e108ccc00e8dcc5eef08ca14ee5825e98ebf563d8ffec4ee AS supercronic
+FROM golang:1.27.5-trixie@sha256:523e75d7317f946a01ec5c2be132f9b54a7440a23c82cc1c05410652921e8001 AS supercronic
 # renovate: datasource=go depName=github.com/aptible/supercronic
 ARG SUPERCRONIC_VERSION=v0.2.51
 RUN CGO_ENABLED=0 go install github.com/aptible/supercronic@${SUPERCRONIC_VERSION}
