@@ -5,7 +5,7 @@ ARG BASE_IMAGE=debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e743
 #####################################################################
 FROM ${BASE_IMAGE} AS builder
 # renovate: datasource=github-tags depName=Alinto/sogo extractVersion=^SOGo-(?<version>.+)$
-ENV SOGO_VERSION=5.12.14
+ENV SOGO_VERSION=5.12.15
 ENV SOPE_VERSION=${SOGO_VERSION}
 # Attention when chaning the source URLs!
 # The script below assumes the source zip files to contain a
